@@ -238,3 +238,42 @@ footer p {
   margin: 0;
   max-width: 100%;
 }
+#menu-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-btn.is-active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+#menu-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.menu-card {
+  border: 1px solid #d6ccc2;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+#order-form {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 32rem;
+}
+
+.field-error {
+  color: #9e1c1c;
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem;
+  min-height: 1.2em;
+}
+
+[aria-invalid="true"] {
+  outline: 2px solid #9e1c1c;
+}
